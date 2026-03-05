@@ -1,0 +1,45 @@
+{
+  "$schema": "https://registry.modelcontextprotocol.io/schemas/server.json",
+  "name": "io.github.christopheb-mb/odoo-mcp-server",
+  "description": "MCP server for Odoo ERP — invoicing, payments, partners, and accounting via XML-RPC. Works with Odoo Online and self-hosted instances.",
+  "repository": {
+    "url": "https://github.com/ChristopheB-MB/odoo-mcp-server",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "packages": [
+    {
+      "registry_name": "npm",
+      "name": "odoo-mcp-server",
+      "version": "1.0.0",
+      "runtime": "node",
+      "transport": [
+        {
+          "type": "stdio"
+        }
+      ],
+      "environment_variables": [
+        {
+          "name": "ODOO_URL",
+          "description": "Odoo instance URL (e.g. https://mycompany.odoo.com)",
+          "required": true
+        },
+        {
+          "name": "ODOO_DB",
+          "description": "Odoo database name (usually the subdomain)",
+          "required": true
+        },
+        {
+          "name": "ODOO_USERNAME",
+          "description": "Odoo login email",
+          "required": true
+        },
+        {
+          "name": "ODOO_API_KEY",
+          "description": "Odoo API key or password",
+          "required": true
+        }
+      ]
+    }
+  ]
+}

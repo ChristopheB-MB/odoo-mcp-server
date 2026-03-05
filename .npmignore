@@ -1,0 +1,6 @@
+src/
+tsconfig.json
+server.json
+.gitignore
+.git/
+node_modules/
