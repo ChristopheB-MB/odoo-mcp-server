@@ -1,5 +1,5 @@
 {
-  "name": "odoo-mcp-server",
+  "name": "@christopheb_npm/odoo-mcp",
   "version": "1.0.0",
   "description": "MCP server for Odoo ERP — invoicing, payments, partners, and accounting via XML-RPC",
   "type": "module",
